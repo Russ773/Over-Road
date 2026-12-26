@@ -14,9 +14,37 @@
 
 ---
 
-Rust refuses any building piece near a road with **"Placing too close to road"**. Over Road replaces that
-blanket ban with a simple rule that keeps roads usable and still lets players build something interesting
-around them:
+## What is Over Road?
+
+Roads are some of the best real estate in Rust, and the game will not let you near them. Try to put a
+foundation down by the roadside and you get **"Placing too close to road"**, no matter how sensible the
+spot is.
+
+Over Road replaces that blanket ban with one simple idea: **the road belongs to everyone, the air above it
+does not.** Players can build right up to the edge of a road on both sides, then join the two halves with a
+bridge that crosses at least one full wall above the tarmac. Cars, horses and anything else that uses the
+road still drive straight through underneath.
+
+> **It is Over Road, not Over Load.** Your base goes over the road. The plugin makes sure it does not come
+> down on it.
+
+### How a bridge gets built
+
+1. **Build beside the road.** Put your foundations down close to the edge. The plugin allows them to within
+   half a metre of the road, where the game would keep you three metres back.
+2. **Go up one wall.** Anything lower than a full wall is refused over the road, with a message saying why.
+   That is what keeps the road itself clear.
+3. **Lay the deck.** From the top of that wall, place floor tiles out across the road. Normally Rust's
+   stability would drop them a few tiles out, because nothing is underneath. Over Road holds the bridge deck
+   up, so it reaches the other side.
+4. **Land on the far side.** Cross over and put a foundation down roughly where the deck ends. Pieces in
+   Rust only connect when they sit on exactly the same grid, which is impossible to judge by eye across a
+   road, so the plugin slides your foundation into line with your base and tells you it did.
+5. **Build on.** Walls, a roof, more storeys: whatever you put on the bridge follows the game's normal
+   stability from there, getting weaker the higher you go, just like on any other base.
+
+The bridge is only as safe as the bases it joins. Cut it off from its foundations in a raid and it falls
+like anything else.
 
 ```
         base                    bridge deck                    base
