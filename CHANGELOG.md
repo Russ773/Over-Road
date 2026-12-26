@@ -2,6 +2,50 @@
 
 All notable changes to Over Road. The plugin was called BuildOverRoads up to 1.6.0.
 
+## 1.9.1 (2026-12-26)
+
+- Fixed the last tile of a bridge being refused as "too wide" at the edge of a bend. The plugin misjudged
+  which way the road ran there and counted the bridge's length as its width. The road's direction is now
+  worked out from the whole stretch of road around the piece, not from one point.
+
+## 1.9.0 (2026-12-26)
+
+- Added a height limit for what is built over the road: 4 walls above the top of the foundation by default,
+  with a floor or roof across the top. Bases beside the road are not limited. The setting is in the config.
+- This replaces the storey setting, which counted from the bridge deck and was off by default. Its message
+  `BridgeTooTall` is replaced by `BridgeTooHigh`.
+
+## 1.8.4 (2026-12-26)
+
+- The widest a bridge may be is now 3 floor tiles by default (was 6). It is a config setting, so a server
+  can raise it.
+
+## 1.8.3 (2026-12-26)
+
+- A bridge now has to be joined to foundations on both sides of the road before it can be widened. Until
+  then it is 1 floor tile wide. After that it earns 3 tiles for each foundation it has on both sides (the
+  side with fewer decides), up to 6.
+- Foundations are counted side by side along the road, so one behind another counts once.
+
+## 1.8.2 (2026-12-26)
+
+- Bridge width now depends on what carries it: 3 floor tiles for each foundation at the road's edge, counted
+  on each bank separately, up to 6. Both numbers are in the config.
+
+## 1.8.1 (2026-12-26)
+
+- Added a bridge width limit. A deck could be run along the road for as far as foundations lined the
+  roadside; now all of a building's floors over the road must fit in one strip across it. A floor that would
+  break the limit is refused with a message.
+
+## 1.8.0 (2026-12-26)
+
+- Now a standard Oxide plugin (`RustPlugin` in `Oxide.Plugins`), so it loads on Oxide as well as Carbon.
+  Developed and tested on Carbon; not yet run on an Oxide server.
+- The plugin title is "Over Road". File names, the config and the permission are unchanged.
+- The plugin only listens for destroyed building pieces while it is holding up at least one bridge deck, and
+  only listens for built pieces when holding decks up is switched on.
+
 ## 1.7.1 (2026-12-26)
 
 - The plugin's author is now listed as Russ.
