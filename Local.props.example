@@ -1,0 +1,7 @@
+<Project>
+  <!-- Copy this file to Local.props and point CarbonRoot at a Rust server folder that has Carbon installed.
+       Local.props is ignored by git, so your own path never ends up in the repository. -->
+  <PropertyGroup>
+    <CarbonRoot>C:\path\to\your\rust\server</CarbonRoot>
+  </PropertyGroup>
+</Project>

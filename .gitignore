@@ -1,0 +1,17 @@
+# Build output from the compile check
+bin/
+obj/
+
+# Your own path to a Rust server (copy Local.props.example)
+Local.props
+
+# Game and Carbon assemblies never belong in the repository
+*.dll
+*.pdb
+
+# Editors
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo

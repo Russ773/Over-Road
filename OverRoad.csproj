@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Compile check only: the deployable file is OverRoad.cs itself (Carbon compiles it on the server).
+       Carbon.targets supplies the Carbon + Rust references. CarbonRoot is the folder of a Rust server with Carbon
+       installed. It comes from Local.props next to this file (copy Local.props.example), or from the command line:
+       dotnet build -p:CarbonRoot=C:\path\to\your\server -->
+  <Import Project="Local.props" Condition="Exists('Local.props')" />
+  <Import Project="$(CarbonRoot)\Carbon.targets" Condition="'$(CarbonRoot)' != '' And Exists('$(CarbonRoot)\Carbon.targets')" />
+
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>OverRoad</AssemblyName>
+    <RootNamespace>Carbon.Plugins</RootNamespace>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>
