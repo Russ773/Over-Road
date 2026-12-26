@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img alt="Version" src="https://img.shields.io/badge/version-1.7.0-2ea44f">
+  <img alt="Version" src="https://img.shields.io/badge/version-1.7.1-2ea44f">
   <img alt="Game" src="https://img.shields.io/badge/game-Rust-cd412b">
   <img alt="Framework" src="https://img.shields.io/badge/framework-Carbon-1f6feb">
   <img alt="Licence" src="https://img.shields.io/badge/licence-GPL--3.0-blue">

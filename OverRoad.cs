@@ -40,7 +40,7 @@ namespace Carbon.Plugins;
 // Pieces only join when they share one 3 m grid, so a foundation put down by eye across the road never meets the
 // deck. A square foundation placed across the road from the player's own building is moved onto that building's
 // grid before it is built.
-[Info("OverRoad", "Chaos-Gaming", "1.7.0")]
+[Info("OverRoad", "Russ", "1.7.1")]
 [Description("Lets players build up to the edge of a road and bridge over it, and optionally over train tracks.")]
 public class OverRoad : CarbonPlugin
 {

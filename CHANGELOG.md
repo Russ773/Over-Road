@@ -2,6 +2,10 @@
 
 All notable changes to Over Road. The plugin was called BuildOverRoads up to 1.6.0.
 
+## 1.7.1 (2026-12-26)
+
+- The plugin's author is now listed as Russ.
+
 ## 1.7.0 (2026-12-26)
 
 - Renamed to **Over Road**. The file is now `OverRoad.cs`, the config and lang files are `OverRoad.json`,
