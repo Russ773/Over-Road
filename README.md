@@ -236,4 +236,4 @@ See [CHANGELOG.md](CHANGELOG.md).
 Over Road is released under the [GNU General Public License v3.0](LICENSE). You may use, change and share
 it, and anything you publish that is built on it must be released under the same licence.
 
-<p align="center"><sub>Made by Chaos-Gaming</sub></p>
+<p align="center"><sub>Made by Russ</sub></p>
